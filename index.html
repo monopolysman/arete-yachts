@@ -30,6 +30,10 @@ p.lede{color:var(--stone);margin:14px 0 0;max-width:46ch}
 .label{margin-top:52px;font-size:11.5px;letter-spacing:.36em;text-transform:uppercase;color:var(--stone);padding-left:.36em}
 .mail{font:italic 400 22px "Cormorant Garamond",Georgia,serif;color:var(--cream);text-decoration:none;margin-top:8px;border-bottom:1px solid transparent}
 .mail:hover{border-color:var(--teal)}
+.where{margin-top:48px;display:grid;gap:14px;justify-items:center}
+.where ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 0;max-width:640px}
+.where li{font:400 21px "Cormorant Garamond",Georgia,serif;padding:0 18px;position:relative}
+.where li+li::before{content:"";position:absolute;left:-4px;top:50%;width:7px;height:7px;border:1px solid var(--teal);transform:translateY(-50%) rotate(45deg)}
 .record{margin-top:44px;display:grid;gap:4px}
 .record b{font:500 28px "Cormorant Garamond",Georgia,serif;letter-spacing:.12em}
 .record span{font-size:13px;color:var(--stone)}
@@ -47,6 +51,9 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
   <svg class="yacht" viewBox="0 0 520 90" aria-hidden="true" fill="none" stroke="#3f8a86" stroke-width="1.2" stroke-linejoin="round"><path d="M30 58 L470 58 L438 76 L70 76 Z"/><path d="M110 58 L140 38 L330 38 L372 58"/><path d="M168 38 L188 24 L290 24 L306 38"/><path d="M150 48h40M206 48h40M262 48h40M318 48h30"/><path d="M226 24 v-12 M226 12 h22"/><path d="M0 84 Q 30 79 60 84 T 120 84 T 180 84 T 240 84 T 300 84 T 360 84 T 420 84 T 480 84 T 540 84" opacity=".7"/></svg>
   <h1>Charter, acquisition and sale, with the discretion of a private office.</h1>
   <p class="lede">Our yachting site is being prepared. In the meantime, we would be delighted to hear from you.</p>
+  <div class="where"><span class="label" style="margin:0">Where we charter and sell</span>
+    <ul><li>French Riviera</li><li>Greece</li><li>Caribbean</li><li>UAE</li></ul>
+    <span style="font-size:14px;color:var(--stone)">And wherever your season takes you.</span></div>
   <span class="label">Enquiries</span>
   <a class="mail" href="mailto:ae@areteandco.com?subject=Yachting%20enquiry">ae@areteandco.com</a>
   <div class="record"><span>Our track record</span><b>PALUMBA</b><span>Sunseeker Predator 84 · Charter</span></div>
