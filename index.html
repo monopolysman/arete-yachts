@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Arete &amp; Co Yachting | Charter, acquisition and sale</title>
 <meta name="description" content="Arete &amp; Co Yachting: yacht charter, acquisition and sale for private clients.">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; connect-src https://hooks.zapier.com; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <link rel="icon" href="favicon.ico" sizes="48x48">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
@@ -51,6 +51,7 @@ p.lede{color:var(--stone);margin:14px 0 0;max-width:46ch}
 footer{padding:0 0 28px;display:grid;gap:12px;justify-items:center;font-size:11.5px;letter-spacing:.32em;text-transform:uppercase;color:var(--stone)}
 footer a{color:var(--stone);text-decoration:none}footer a:hover{color:var(--cream)}
 a:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
+.plwrap{margin-top:56px;padding-top:36px;border-top:1px solid var(--hair);text-align:left;max-width:620px}.plwrap h3{font-size:30px}
 </style>
 </head>
 <body>
@@ -67,6 +68,7 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
     <span style="font-size:14px;color:var(--stone)">And wherever your season takes you.</span></div>
   <span class="label">Enquiries</span>
   <a class="mail" href="mailto:ae@areteandco.com?subject=Yachting%20enquiry">ae@areteandco.com</a>
+  <div class="plwrap" data-private-list data-heading="Join the private list" data-lede="Be first to hear about charters, yachts for sale and new destinations. Sent rarely."></div>
   <div class="record"><span>Our track record</span><b>PALUMBA</b><span>Sunseeker Predator 84 · Charter</span></div>
 </main>
 <footer>
@@ -75,5 +77,6 @@ a:focus-visible{outline:2px solid var(--teal);outline-offset:4px}
   <a href="https://www.areteandco.com/legal.html">Legal</a>
   <span style="letter-spacing:.04em;text-transform:none;font-size:11.5px;max-width:60ch;line-height:1.6;opacity:.8">Arete &amp; Co is a trading name of Arete RE London Limited, registered in England and Wales, company number 17017938. Registered office: 51 South Audley Street, Mayfair, London W1K 2AA.</span>
 </footer>
+<script src="signup.js" data-site="areteyachts.com" data-preset="yachting" data-dark="1"></script>
 </body>
 </html>
